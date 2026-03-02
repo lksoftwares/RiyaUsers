@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --watch app.js",
+    "migrate": "npx sequelize-cli db:migrate",
+    "start:prod": "npm run migrate && npm start"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "express-generator": "^4.16.1",
+    "mssql": "^12.2.0",
+    "sequelize": "^6.37.7",
+    "sequelize-cli": "^6.6.5",
+    "tedious": "^19.2.1"
+  }
+}
